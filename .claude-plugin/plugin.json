@@ -1,0 +1,20 @@
+{
+  "name": "structured-docs-style",
+  "displayName": "Structured Docs Style",
+  "description": "Makes Claude document in a clean, scannable structure: sub-pages instead of long pages, tables over paragraphs, comparison tables for options, and no duplicated content. Built for Notion first.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Divyadeep Sawhney"
+  },
+  "license": "MIT",
+  "keywords": [
+    "documentation",
+    "notion",
+    "wiki",
+    "knowledge-base",
+    "writing"
+  ],
+  "icon": "./.claude-plugin/icon.png",
+  "homepage": "https://github.com/divyadeepsawhney/structured-docs-style",
+  "repository": "https://github.com/divyadeepsawhney/structured-docs-style"
+}
