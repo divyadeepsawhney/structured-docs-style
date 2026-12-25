@@ -17,7 +17,7 @@ Ask Claude to document, write up, save, restructure, reorganize, clean up or tid
 
 ## What it needs
 
-The plugin only adds written guidance for Claude. To create or edit pages, Claude needs a Notion connection that you set up separately.
+The plugin only adds written guidance for Claude. It can create and edit Notion pages when Claude is connected to Notion.
 
 ## License
 
