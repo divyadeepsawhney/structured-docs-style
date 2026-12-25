@@ -21,7 +21,7 @@ The plugin has no code, no scripts and no network access of its own. It only add
 
 ## Install
 
-The repository is private, so you need access to it. Keep a local copy of the plugin folder, then add it to Claude Code as a local plugin. Claude Code's plugin documentation explains the current way to do that.
+Keep a local copy of the plugin folder, then add it to Claude Code as a local plugin. Claude Code's plugin documentation explains the current way to do that.
 
 ## License
 
