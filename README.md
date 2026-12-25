@@ -7,7 +7,7 @@ A Claude plugin with one skill that keeps documentation clean and easy to scan. 
 When you ask Claude to document something, write it up, or reorganize an existing page, the skill makes Claude follow four rules:
 
 1. **Sub-pages over long pages.** A short parent page links to one sub-page per topic.
-2. **Tables over paragraphs.** Steps, settings, owners and other repeating fields go in tables.
+2. **Tables over paragraphs.** Steps, owners and other repeating fields go in tables.
 3. **Comparison tables.** When options are weighed, they are compared side by side and the decision is stated in one line.
 4. **No duplication.** If content already exists elsewhere, Claude links to it with a short summary instead of copying it.
 
@@ -17,11 +17,7 @@ Ask Claude to document, write up, save, restructure, reorganize, clean up or tid
 
 ## What it needs
 
-The plugin has no code, no scripts and no network access of its own. It only adds instructions. To create or edit pages, Claude needs a Notion connection that you set up separately.
-
-## Install
-
-Keep a local copy of the plugin folder, then add it to Claude Code as a local plugin. Claude Code's plugin documentation explains the current way to do that.
+The plugin only adds written guidance for Claude. To create or edit pages, Claude needs a Notion connection that you set up separately.
 
 ## License
 

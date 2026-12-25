@@ -9,12 +9,12 @@ Apply these rules whenever documenting anything in Notion (or another documentat
 
 ## 1. Sub-pages over long pages
 - Create a short parent page: one-line purpose, a table of contents linking to sub-pages.
-- One topic per sub-page (e.g. Overview, Setup, Configuration, Decisions, Troubleshooting, References).
+- One topic per sub-page (e.g. Overview, Getting started, Options, Decisions, Troubleshooting, References).
 - Split any section that would run longer than roughly one screen into its own sub-page.
 - Keep sub-page titles short and specific. Link siblings to each other where relevant.
 
 ## 2. Tables over paragraphs
-- Use a table for anything with repeating fields: steps, settings, components, commands, ports, credentials locations, owners, statuses, pros/cons.
+- Use a table for anything with repeating fields: steps, options, components, actions, ports, access details, owners, statuses, pros/cons.
 - Prefer short cell text. Use prose only for a brief intro line or when nothing tabular fits.
 - Use a database instead of a table when rows will grow over time or need filtering.
 
